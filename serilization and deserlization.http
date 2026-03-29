@@ -1,0 +1,6 @@
+@serilization_and_deserlization_HostAddress = http://localhost:5002
+
+GET {{serilization_and_deserlization_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
